@@ -24,5 +24,5 @@ Hi
 
 <img src="https://readme-typing-svg.demolab.com?pause=1000&center=true&width=500&lines=Anime+%7C+Manga+%7C+Light+Novels;IT+-+Software+%26+Hardware;VTuber+%7C+Music+%7C+Games;Linguistics+%7C+Psychology+%7C+Philosophy" />
 
-https://img.shields.io/badge/Your%20stars-856-yellow?logo=github
-https://komarev.com/ghpvc/?username=panel690&label=Views&color=blue&style=flat
+![Your stars](https://img.shields.io/badge/Your%20stars-856-yellow?logo=github)
+![Profile views](https://komarev.com/ghpvc/?username=panel690&label=Views&color=blue&style=flat)
